@@ -110,7 +110,7 @@ export default function AudioPlayer() {
         <div className="w-1/3 flex items-center justify-center gap-3">
           <div className="relative w-10 h-10 md:w-12 md:h-12 shrink-0 rounded-xl overflow-hidden bg-slate-200 border border-slate-300/80 shadow-sm">
             <Image
-              src="/images/cover-boogie.jpg"
+              src="/images/cover-belikeawoman.jpg"
               alt="Track Cover"
               fill
               sizes="100px"
@@ -122,10 +122,10 @@ export default function AudioPlayer() {
           </div>
           <div className="truncate text-left font-sans">
             <p className="text-xs md:text-sm font-bold text-slate-900 truncate leading-tight">
-              BOOGIE
+              Be Like A Woman
             </p>
             <p className="text-[10px] md:text-xs text-slate-600 font-medium truncate mt-0.5">
-              BROCKHAMPTON • Saturation III • 2017
+              Chris Rainbow • White Trails (Expanded) • 1979
             </p>
           </div>
         </div>

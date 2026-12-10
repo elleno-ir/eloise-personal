@@ -102,4 +102,14 @@ export const projectsData = [
     link: "https://www.instagram.com/p/DeW4zscz2V5/",
     type: "Archive",
   },
+  {
+    id: "archive-07",
+    label: "Design Archive 07",
+    title: "Peduli Kembar Lima - Documentation",
+    pblCode: "Documentation",
+    year: "2026",
+    coverImage: "/images/archive-7.jpg",
+    link: "https://www.instagram.com/p/DgwbGF7kWSQ/",
+    type: "Archive",
+  },
 ];
